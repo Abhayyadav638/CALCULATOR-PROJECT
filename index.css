@@ -1,0 +1,20 @@
+.ab {
+    border: 2px solid black;
+    border-radius: 2px;
+    width: 200px;
+  }
+  
+  .display{
+    margin: 10px;
+    width: 85%;
+  }
+  .button-con{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+  }
